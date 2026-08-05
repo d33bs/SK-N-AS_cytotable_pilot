@@ -1,0 +1,11 @@
+[project]
+name = "sk-n-as-cytotable-pilot"
+version = "0.1.0"
+description = "Pilot scripts for shrinking and inspecting SK-N-AS CytoTable SQLite data"
+requires-python = ">=3.11"
+dependencies = [
+    "cytotable[iceberg-images]>=1.2.3",
+]
+
+[tool.uv]
+package = false

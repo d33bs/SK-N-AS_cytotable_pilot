@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data: original full-plate sqlite (too large to commit) and
+# generated CytoTable/Iceberg warehouse output (not ready to commit yet)
+BR00148945.sqlite
+BR00148945_image1_iceberg_warehouse/
+
+# Parsl run artifacts
+runinfo/
