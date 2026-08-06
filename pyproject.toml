@@ -9,3 +9,7 @@ dependencies = [
 
 [tool.uv]
 package = false
+
+[tool.uv.sources]
+# CytoTable PR #495 (parallelize iceberg image crop export): https://github.com/cytomining/CytoTable/pull/495
+cytotable = { git = "https://github.com/d33bs/CytoTable.git", branch = "images-performance" }

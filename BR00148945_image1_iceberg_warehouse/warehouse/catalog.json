@@ -1,0 +1,22 @@
+{
+  "namespaces": [
+    "images",
+    "profiles"
+  ],
+  "properties": {
+    "data-producer": "https://github.com/cytomining/CytoTable",
+    "data-producer-version": "0.0.post1.dev391"
+  },
+  "tables": {
+    "images.image_crops": "file:///home/davebunten/Documents/work/SK-N-AS_cytotable_pilot/BR00148945_image1_iceberg_warehouse/warehouse/images/image_crops/metadata/00001-0af7ecd4-6fec-49cd-86a1-ba2d893f312b.metadata.json",
+    "profiles.joined_profiles": "file:///home/davebunten/Documents/work/SK-N-AS_cytotable_pilot/BR00148945_image1_iceberg_warehouse/warehouse/profiles/joined_profiles/metadata/00001-60a62fb8-1003-4c10-9d07-fe2c9bd15211.metadata.json"
+  },
+  "views": {
+    "profiles.profile_with_images": {
+      "base_table": "profiles.joined_profiles",
+      "bbox_column_map": {},
+      "image_table": "images.image_crops",
+      "kind": "profile_with_images"
+    }
+  }
+}

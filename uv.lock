@@ -825,8 +825,8 @@ wheels = [
 
 [[package]]
 name = "cytotable"
-version = "1.2.3"
-source = { registry = "https://pypi.org/simple" }
+version = "0.0.post1.dev391"
+source = { git = "https://github.com/d33bs/CytoTable.git?branch=images-performance#c3ee8f33502f2948a46d06a486e1599b20268f8e" }
 dependencies = [
     { name = "anndata", version = "0.12.19", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "anndata", version = "0.13.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
@@ -841,10 +841,6 @@ dependencies = [
     { name = "scipy", version = "1.18.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "zarr", version = "3.1.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "zarr", version = "3.3.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/e1/ec/4ac7ce883d338b5c1bb12120a10c97d567f18b9209528a8ff8a8e602282e/cytotable-1.2.3.tar.gz", hash = "sha256:91b0a7fc869dec5f41614281bdff865ff0e095fc89408ba8450c1cdbe53a3ca3", size = 605404 }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/df/e0/6671cfaeb1953aa66ecc8ce580801ad6e81600b6d903ce6f8a5934fee79d/cytotable-1.2.3-py3-none-any.whl", hash = "sha256:94c321059e4745c3918c7979bc75bee00bf6f5bb4ee62387fe50bc49e5818336", size = 65550 },
 ]
 
 [package.optional-dependencies]
@@ -3762,7 +3758,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "cytotable", extras = ["iceberg-images"], specifier = ">=1.2.3" }]
+requires-dist = [{ name = "cytotable", extras = ["iceberg-images"], git = "https://github.com/d33bs/CytoTable.git?branch=images-performance" }]
 
 [[package]]
 name = "sortedcontainers"

@@ -1,6 +1,6 @@
 UV := $(shell command -v uv 2>/dev/null)
 
-.PHONY: install-uv install shrink convert clean
+.PHONY: install-uv install shrink convert convert-parquet verify clean
 
 # Installs uv (https://astral.sh/uv) if it isn't already on PATH.
 install-uv:
@@ -24,6 +24,17 @@ shrink: install
 convert: install shrink
 	uv run python convert_image1_to_iceberg.py
 
+# Converts BR00148945_image1.sqlite into a compartments-only Parquet file
+# via CytoTable (no image export) -- a timing baseline against `convert`.
+convert-parquet: install shrink
+	uv run python convert_image1_to_parquet.py
+
+# Verifies joined_profiles in the Iceberg warehouse matches the single-cell
+# object count in the source SQLite (see verify_warehouse.py).
+verify: install
+	uv run python verify_warehouse.py
+
 clean:
 	rm -f BR00148945_image1.sqlite
+	rm -f BR00148945_image1.parquet
 	rm -rf BR00148945_image1_iceberg_warehouse
